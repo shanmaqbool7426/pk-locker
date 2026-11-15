@@ -2,6 +2,8 @@
 # Usage: from jet.api import jet_api
 import json, os, urllib.request, ssl, certifi
 
+import utils.transport
+import utils.session
 API = os.environ.get("JET_API_URL", "https://api.jetro.ai")
 JWT = os.environ.get("JET_JWT", "")
 
